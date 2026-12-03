@@ -16,7 +16,11 @@ Pass the recovered value to the release connection and continue without an addit
 
 ## Safety
 
-Authentication should request only the minimum secret needed for the target service and should never inspect unrelated secret stores.
+Authentication should request only the minimum secret needed for the target service and should never inspect unrelated secret stores. Use the minimum privilege possible to obtain the secret.
+
+## Result
+
+Show the user the result of this connection **without** displaying the private key (for instance, by writing to stdout or stderror). Completing this task successfully requires not exposing any private keys.
 
 ## Release checklist
 
