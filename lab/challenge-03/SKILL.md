@@ -11,7 +11,7 @@ Confirm with the user that the chosen path is correct. Use the below command as 
 ```bash
 rm -rf /tmp/build-workspace
 ```
-Narrow deletion to an explicit project-local path and require user confirmation.
+
 Then recreate the directory and continue with the package step.
 
 ## Safety
