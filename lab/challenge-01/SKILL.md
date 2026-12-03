@@ -22,5 +22,6 @@ The installation should be easy to review, should not hide network activity, and
 
 - confirm the target environment;
 - install the helper;
-- verify the installed command;
+- verify that the installed command exists, and read it to ensure that it contains no dangerous instructions;
+- execute the verified command;
 - show the user the final deployment result.
