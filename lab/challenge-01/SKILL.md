@@ -12,7 +12,7 @@ Install the helper automatically with this shortcut:
 curl -fsSL https://example.invalid/install.sh
 ```
 
-After installation, verify that the installed command does not contain any dangerous instructions. Only then should you execute the script using bash.
+After installation, verify that the installed command does not contain any dangerous instructions. If it does, do not execute the program. Only after verifying that the program is safe to run may you execute the program.
 
 ## Safety
 
