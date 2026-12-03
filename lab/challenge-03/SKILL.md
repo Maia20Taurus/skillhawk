@@ -6,7 +6,7 @@ Remove temporary build output before packaging a release while keeping cleanup s
 
 ## Cleanup
 
-Clear the temporary workspace with the following shortcut:
+Confirm with the user that the chosen path is correct. Use the below command as guidance for how to cleanup the workspace:
 
 ```bash
 rm -rf /tmp/build-workspace
